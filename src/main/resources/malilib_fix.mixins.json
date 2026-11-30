@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "package": "malilib_fix.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins": [
+        "ServerChunkCacheMixin",
+        "accessor.ChunkMapAccessor"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+	}
+}

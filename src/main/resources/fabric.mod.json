@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "malilib_fix",
+	"version": "${version}",
+	"name": "MaLiLib_Fix",
+	"description": "一个用于在修复 '高MSPT集成服务器上 MaLiLib 方块信息预览功能导致客户端帧率异常下降' 问题的模组",
+	"authors": [
+		"DeepSeek",
+		"FullError11"
+	],
+	"contact": {
+		"sources": "https://github.com/FullError11/MaLiLib-FIX"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/malilib_fix/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"malilib_fix.MaLiLib_Fix"
+		]
+	},
+	"mixins": [
+		"malilib_fix.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
